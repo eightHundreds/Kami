@@ -1,8 +1,6 @@
 name: Kami release
 
 on:
-  schedule:
-    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
